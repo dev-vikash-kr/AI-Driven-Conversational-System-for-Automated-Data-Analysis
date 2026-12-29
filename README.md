@@ -1,7 +1,5 @@
 # AI-Driven Conversational System for Automated Data Analysis
 
-# AI-Driven Conversational System for Automated Data Analysis
-
 An AI-powered web application that allows users to upload Excel or CSV files and interact with their data using natural language queries. The system automatically analyzes datasets, generates insights, and creates visual reports without requiring SQL queries or Python scripting knowledge.
 
 ---
